@@ -31,7 +31,6 @@ form.addEventListener("submit", (event) => {
 
     .then(data => {
         if (data) {
-            console.log(data);
             localStorage.setItem("token", data.token);
             window.location.href = "index.html";
         }

@@ -116,10 +116,15 @@ nav li {
 	font-size: 1.2em;
 }
 
-li:hover {
-	color: #B1663C;
-	cursor: pointer;
+nav li:hover {
+    font-weight: 700;
+    cursor: pointer;
 }
+nav a {
+    color: inherit;
+    text-decoration: none;
+}
+
 #introduction {
 	display: flex;
 	align-items: center;
@@ -165,6 +170,10 @@ li:hover {
     color: #000000;
     text-decoration: none;
 }
+#edit-link:hover {
+    font-weight: 700;
+    cursor: pointer;
+}
 .filters {
 	display: flex;
 	justify-content: center;
@@ -184,13 +193,12 @@ li:hover {
     text-align: center;
 	color:#1D6154;
 }
-.filters .all {
-	background-color: #1D6154;
-	color: #FFFEF8;
+.filters button.active {
+    background-color: #1D6154;
+    color: #FFFEF8;
 }
-.filters button:hover {
-	color: #B1663C;
-	cursor: pointer;
+.filters button {
+    cursor: pointer;
 }
 
 
@@ -249,8 +257,8 @@ input[type="submit"]{
 	border-radius: 60px ;
 }
 input[type="submit"]:hover {
-	color: #B1663C;
-	cursor: pointer;
+    background-color: #0E2F28;
+    cursor: pointer;
 }
 
 footer nav ul {
@@ -307,7 +315,7 @@ footer nav ul {
 }
 
 #login label[for="email"] {
-    margin-top: 43px;
+    margin-top: 23px;
 }
 
 #login label[for="mdp"] {
@@ -325,6 +333,10 @@ footer nav ul {
     color: #FFFFFF;
     border-radius: 60px;
 }
+#login input[type="submit"]:hover {
+    background-color: #0E2F28;
+    cursor: pointer;
+}
 
 #login a {
     display: block;
@@ -334,7 +346,16 @@ footer nav ul {
     color: #3D3D3D;
     text-decoration: underline;
 }
-
+#login a:hover {
+    font-weight: 700;
+    cursor: pointer;
+}
+#login-error {
+    color: red;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
 /* Footer de la page Login */
 .login-page footer {
     height: 60px;
@@ -512,7 +533,9 @@ footer nav ul {
     display: block;
     margin: auto;
 }
-
+#add-photo-button:hover {
+    background-color: #0E2F28;
+}
 /* ============================= */
 /* ZONE 2 : AJOUT PHOTO */
 /* ============================= */
@@ -557,6 +580,23 @@ footer nav ul {
     align-items: center;
     justify-content: center;
     gap: 10px;
+
+    position: relative;
+}
+.remove-photo {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    width: 26px;
+    height: 26px;
+    border: none;
+    border-radius: 50%;
+    background-color: #1D6154;
+    color: white;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
 }
 
 /* Icône image */
@@ -688,7 +728,9 @@ footer nav ul {
 #add-photo-form button[type="submit"]:not(:disabled) {
     background-color: #1D6154;
 }
-
+#add-photo-form button[type="submit"]:not(:disabled):hover {
+    background-color: #0E2F28;
+}
 /* Zone d'ajout de photo */
 .upload-area {
     position: relative;
@@ -714,4 +756,15 @@ footer nav ul {
     font-size: 14px;
     text-align: center;
     margin: 10px 0;
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
